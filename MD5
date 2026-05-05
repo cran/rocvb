@@ -1,0 +1,13 @@
+3cd9f3b534ca0480bda9fddaa31adfa3 *DESCRIPTION
+b5255b030bb3d73016a9c93be45b06e0 *LICENSE
+875ff1b8eb7845ac74438ba6e06b2b16 *NAMESPACE
+3fcbdc76b933adda335b2ef63b65569a *R/globals.R
+5a71f3b695d689d5054f7ed323159961 *R/rocvb.R
+380e030d646bfa8a230963946624ad26 *README.md
+4ea5fbc36070b7c18c8d21f9728526c1 *man/auc.ci.mar.Rd
+060bbe12d3ea55ca60ea0cfbc892b4ca *man/sen.ci.mar.Rd
+9eaccc65ba380269ab1fcd99afae6a65 *man/yi.ci.mar.Rd
+3ed175d2c2da9816e9b7a464410ed2ae *tests/testthat.R
+1a6c5aff9acab0ad647dbcd42a110fb4 *tests/testthat/test-auc_ci_mar.R
+55a04ae64129f5533fd19ae172d82beb *tests/testthat/test-sen_ci_mar.R
+afd1845d84e0987c8bd04fe153518b91 *tests/testthat/test-yi_ci_mar.R
